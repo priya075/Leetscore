@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leetscore</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>LeetScore</h1>
+        <div class="user-cont">
+            <h4 class="hdr">Enter your username below: </h4>
+            <div class="user-search">
+                <input type="text" id="user-name">
+                <button type="submit" id="search-btn">Search</button>
+            </div>
+        </div>
+        <div class="stats-cont">
+            <div class="progress-charts">
+                <div class="easy-progress-chart circle">
+                    <span id="easy-count"></span>
+                    Easy
+                </div>
+                <div class="medium-progress-chart circle">
+                    <span id="medium-count"></span>
+                    Medium
+                </div>
+                <div class="hard-progress-chart circle">
+                    <span id="hard-count"></span>
+                    Hard
+                </div>
+            </div>
+            <div id="grid-chart">
+                
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

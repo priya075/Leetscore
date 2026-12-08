@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(241, 231, 173, 0.281);
+}
+
+.container{
+    background-color: rgba(252, 233, 89, 0.865);
+    width: 400px;
+    /* height: 270px; */
+    border-radius: 0.5rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+h1{
+    text-align: center;
+    color: gray;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+.user-cont{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.user-search{
+    display: flex;
+    justify-content: space-between;
+}
+
+#user-name{
+    width: 66%;
+    padding: 0.4rem;
+    border-radius: 0.3rem;
+    border: 1px solid rgb(233, 225, 225);
+    overflow: hidden;
+    background-color: rgb(243, 238, 238);
+}
+
+#search-btn{
+    width: 18%;
+    padding: 0.1rem;
+    background-color: rgb(95, 95, 244);
+    color: white;
+    border-radius: 0.3rem;
+    border: 1px solid blue;
+}
+
+.progress-charts{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.circle{
+    height: 5rem;
+    width: 5rem;
+    background-color: grey;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid rgb(212, 209, 209);
+    background: conic-gradient(white var(--progress-degree,0%), rgb(212, 209, 209) 0%);
+}
+
+.circle span{
+    position: relative;
+}
+
+#grid-chart{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.cards{
+    background-color: orange;
+    width: 190px;
+    max-width: 210px;
+    border-radius: 0.7rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 4.5rem;
+}
+
+.cards h4{
+    font-size: 0.8rem;
+}
+
